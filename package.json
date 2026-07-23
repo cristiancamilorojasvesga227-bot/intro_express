@@ -1,16 +1,25 @@
 {
   "name": "intro-express-js-cristian-rojas",
   "version": "1.0.0",
-  "description": "",
+  "description": "introduccion a exprex con al ficha 3407184",
+  "keywords": [],
+  "homepage": "https://github.com/cristiancamilorojasvesga227-bot/intro_express#readme",
+  "bugs": {
+    "url": "https://github.com/cristiancamilorojasvesga227-bot/intro_express/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cristiancamilorojasvesga227-bot/intro_express.git"
+  },
+  "license": "ISC",
+  "author": "cristian rojas",
+  "type": "commonjs",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "devDependencies": {}
 }
