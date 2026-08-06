@@ -1,6 +1,6 @@
-import express from "express";
-import "dotenv/config";
-import cors from "cors";
+const express = require("express");
+require("dotenv/config");
+const cors = require("cors");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -53,6 +53,25 @@ app.get('/productos/:nombre', (req, res) => {
 
 app.get('/aprendices', (req, res) => {
   res.json({ nombre: 'Juan', ficha: '3407184', programa: 'Tecnologia ADSO' });
+});
+
+app.get('/comando', (req, res) => {
+  const datosPersonals = {
+    nombre: 'Cristian',
+    apellido: 'Rojas',
+    telefono: '3132548709'
+  };
+
+  const datosPrograma = {
+    nombre: 'Análisis y Desarrollo de Software',
+    tipo_programa: 'ADSO',
+    ficha: '3407184'
+  };
+
+  res.json({
+    personals: datosPersonals,
+    programa: datosPrograma
+  });
 });
 
 app.listen(port, function () {
